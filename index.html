@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Image-Carousel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="slider-title">Image Carousel</h1>
+
+  <div class="slider-container">
+    <div class="slider">
+
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');">
+        <div class="overlay"></div>
+        <div class="text-box">
+          <h2>AUSTRALIA</h2>
+          <p>Beaches, cities and kangaroos.</p>
+          <button>See More</button>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e');">
+        <div class="overlay"></div>
+        <div class="text-box">
+          <h2>SWITZERLAND</h2>
+          <p>Snowy mountains and scenic views.</p>
+          <button>See More</button>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1');">
+        <div class="overlay"></div>
+        <div class="text-box">
+          <h2>ICELAND</h2>
+          <p>Land of fire and ice.</p>
+          <button>See More</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="navigation">
+      <button class="prev">←</button>
+      <button class="next">→</button>
+    </div>
+
+    <div class="dots"></div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
